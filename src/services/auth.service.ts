@@ -9,4 +9,9 @@ export const authService = {
     });
     return data;
   },
+
+  async getMe() {
+    const { data } = await axiosClient.get('/auth/me');
+    return data;
+  },
 };
